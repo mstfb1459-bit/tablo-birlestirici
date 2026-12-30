@@ -1,0 +1,17 @@
+[package]
+name = "birlestir"
+version = "1.0.0"
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "TabloBirlestirici"
+path = "src/main.rs"
+
+[dependencies]
+corseus-ortak = { workspace = true, features = ["tablo"] }
+serde.workspace = true
+
+
+[build-dependencies]
+corseus-yapim.workspace = true
